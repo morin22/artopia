@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" role="img" aria-labelledby="title">
+  <title id="title">Artopia logo</title>
+  <g fill="none" stroke="#4b0712" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M92 91V52a33 33 0 0 1 66 0v39" stroke-width="3.5"/>
+    <path d="M100 90V54a25 25 0 0 1 50 0v37" stroke-width="1.4"/>
+    <path d="m111 91 16-13h34l13-11h26l13-11h24" stroke-width="3"/>
+    <path d="M127 78v13m13-13v13m21-13v13m13-24v24m26-35v35m13-46v46" stroke-width="2.4"/>
+    <path d="M61 82c23-17 44-16 61-4m112-23c22-3 37 2 45 13-12 9-25 17-39 23" stroke-width="2.5"/>
+    <path d="M189 80 217 50m-10 39 20-24" stroke-width="4"/>
+    <path d="M204 91c8-2 14-8 16-16l-8-4-14 15z" fill="#4b0712" stroke-width="1.5"/>
+    <path d="m125 29 4-9 4 9 9 4-9 4-4 9-4-9-9-4z" fill="#4b0712" stroke="none"/>
+    <path d="M84 61c7-7 13-8 19-2 8-7 15-5 19 3m25-1c7-7 13-7 19-2 6-5 12-4 16 2" stroke-width="1.3"/>
+  </g>
+  <text x="160" y="128" text-anchor="middle" fill="#4b0712" font-family="Georgia, 'Times New Roman', serif" font-size="43" letter-spacing="1.5">ARTOPIA</text>
+  <path d="M68 146h80m24 0h80" stroke="#4b0712" stroke-width="1.6"/>
+  <path d="m155 140 5-8 5 8 8 5-8 4-5 8-5-8-8-4z" fill="#4b0712"/>
+</svg>

@@ -73,3 +73,17 @@
 .product-art .product-photo{width:100%;height:100%;background-image:url('assets/christmas-canvas-designs.jpg');background-size:300% auto;background-repeat:no-repeat;background-position-y:center}
 .christmas-product-strip{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:180px}
 @media(max-width:620px){.christmas-product-strip{grid-template-rows:145px}.christmas-mini-art span{font-size:9px;padding:6px 3px}.product-art{height:118px}}
+.brand{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;letter-spacing:normal}
+.brand-logo{width:145px;height:70px;display:block;object-fit:contain}
+.brand-caption{font:7px var(--sans);letter-spacing:.23em;color:var(--muted);margin-top:-2px;margin-left:4px}
+.brand-light .brand-logo{filter:brightness(0) invert(1)}
+.brand-light .brand-caption{color:#d3bfae}
+.instagram{background:var(--wine);padding-top:55px;padding-bottom:70px}
+.insta-card{background:transparent;color:#fff4e7}
+.insta-card .eyebrow{color:#e6d4c2}
+.insta-card h2{color:#fff4e7}
+.insta-card h2 em{color:var(--gold)}
+.insta-card p{color:#e0cfc2}
+.insta-card .text-link{color:#fff4e7;border-color:#c4a36a}
+.insta-icon{color:#fff4e7}
+@media(max-width:620px){.brand-logo{width:122px;height:58px}.brand-caption{font-size:6px}.instagram{padding-top:42px;padding-bottom:60px}}
