@@ -66,3 +66,10 @@
 @media(max-width:620px){.christmas-main-card{grid-template-columns:1fr}.christmas-product-strip{min-height:225px}.christmas-mini-art{min-height:100px}.christmas-mini-art svg{max-height:110px}.christmas-main-card .card-content{padding:22px}.product-options{gap:6px}.product-option{padding:5px}.product-option.selected{padding:4px}.product-art{height:92px}.product-name{font-size:11px}.product-price{font-size:10px}.discount-tag{font-size:7px;left:5px;top:5px}.payment-summary{gap:5px}.payment-summary>div{padding:8px}.payment-summary span{font-size:7px}.payment-summary b{font-size:14px}.slot-count-grid{grid-template-columns:repeat(2,1fr)}.day-date-form,.capacity-form{grid-template-columns:1fr auto}.day-date-form input,.capacity-form label{grid-column:1/-1}.day-date-form .button,.capacity-form .button{grid-column:2;grid-row:1}.admin-table{min-width:660px}}
 
 .workshop-grid{grid-template-columns:minmax(0,1fr)}
+.christmas-mini-art .product-photo{position:absolute;inset:0;background-image:url('assets/christmas-canvas-designs.jpg');background-size:300% auto;background-repeat:no-repeat;background-position-y:center}
+.christmas-mini-art .photo-tree,.product-art .photo-tree{background-position-x:0%}
+.christmas-mini-art .photo-snowman,.product-art .photo-snowman{background-position-x:50%}
+.christmas-mini-art .photo-lantern,.product-art .photo-lantern{background-position-x:100%}
+.product-art .product-photo{width:100%;height:100%;background-image:url('assets/christmas-canvas-designs.jpg');background-size:300% auto;background-repeat:no-repeat;background-position-y:center}
+.christmas-product-strip{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:180px}
+@media(max-width:620px){.christmas-product-strip{grid-template-rows:145px}.christmas-mini-art span{font-size:9px;padding:6px 3px}.product-art{height:118px}}
