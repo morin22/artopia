@@ -1,24 +1,19 @@
 # Artopia
 
-A responsive bilingual (English / Arabic) workshop website with an independent booking flow for each workshop, WhatsApp handoff, and a private Supabase owner dashboard.
+A responsive bilingual English/Arabic Artopia website with one Christmas Workshops experience, three canvas designs, live slot availability, InstaPay screenshot submission, and an authenticated owner dashboard.
 
-## Preview
+## Local preview
 
-Open `index.html` in a browser or serve this directory with any static web server. With the blank configuration in place, the UI runs in **local preview mode**: booking requests live only in that browser's local storage. It is not suitable for accepting public bookings.
+Open `index.html` or serve the folder with `python3 -m http.server 8000`. With blank Supabase settings the booking form works in preview mode only: no real booking is confirmed, and no screenshot is sent to Artopia.
 
-## Enable live bookings and the owner dashboard
+## Configure live bookings
 
-1. Create a Supabase project and run [`supabase.sql`](supabase.sql) in its SQL editor.
-2. Create the owner login under Supabase Authentication. Copy that user's UUID and insert it into `public.admin_users` using the final SQL comment in `supabase.sql`.
-3. In `index.html`, fill in `window.ARTOPIA_CONFIG` with the Supabase project URL, the **publishable/anon key**, official WhatsApp number in international digits (without `+`), and the Instapay handle supplied by the owner.
-4. In Supabase Auth settings, add the deployed website URL to the allowed site URLs. Keep email/password sign-in enabled and do not expose a service-role key.
-5. Add workshop dates and update seat counts in the owner dashboard. Set customer-facing images by entering their public image URL in the workshop editor. The venue hero and workshop cover images are included in `assets/`.
+1. Create a Supabase project and run [`supabase.sql`](supabase.sql) in the SQL editor. It creates the day/slot schedule, booking tables, capacity guards, RLS policies, and a private screenshot bucket.
+2. Create the owner login in Supabase Authentication using an email and password. Copy the user UUID and grant dashboard access with the final SQL statement in `supabase.sql`. Keep these credentials private; they are never written into the site.
+3. In `index.html`, set `window.ARTOPIA_CONFIG.supabaseUrl`, `supabaseAnonKey`, and the official `instapayHandle`. Only use the project's public anon/publishable key in the website. Never expose a service-role key.
+4. In Supabase Auth settings, allow the deployed Netlify URL.
+5. Sign in through Owner Access, set the exact Thursday/Friday/Saturday dates, and adjust each slot's customer capacity. Default slots are Thursday 7–9 PM; Friday and Saturday 12–2 PM, 4–6 PM, 7–9 PM, and 9–11 PM.
 
-The database validates booking totals and capacity on the server. Pending and confirmed requests reserve capacity; rejected requests release it. Visitors can create a pending booking, but cannot read booking records or set payment state. Only an authenticated account granted the `admin_users` role can access customer records and change booking/payment statuses. Revenue totals include payment-received and confirmed payments only.
+Each design is priced at 680 EGP after a 20% discount from 850 EGP. The checkout collects a 340 EGP deposit screenshot and records a 340 EGP workshop-day balance. A submitted screenshot immediately confirms the booking, as requested. The database stores screenshots in a private bucket and only an authenticated owner can view them. The public booking form cannot read customer records. Slot capacity is enforced server-side to prevent overbooking.
 
-## Notes
-
-- Booking details are saved to Supabase before WhatsApp opens.
-- Instapay instructions show the configured handle; payment is never automatically marked as received.
-- Payment screenshot upload is not configured. Add a private Supabase Storage bucket and an authenticated review flow before enabling it.
-- Owner dashboard actions require the Supabase setup above. No owner password or payment/phone detail is hardcoded in this project.
+The site deploys as static files from the repository root; `netlify.toml` sets that publish directory.

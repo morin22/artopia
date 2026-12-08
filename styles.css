@@ -14,3 +14,55 @@
 .hero-copy{position:relative;z-index:2;max-width:520px}
 .hero-art{display:none}
 @media(max-width:620px){.hero{min-height:680px;background-image:linear-gradient(180deg,rgba(248,241,232,.96) 0%,rgba(248,241,232,.89) 43%,rgba(248,241,232,.25) 100%),url('assets/artopia-cairo-venue.jpg');background-position:center center}.hero-copy{max-width:100%}}
+.christmas-main-card{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;background:#fffaf4}
+.christmas-product-strip{min-height:310px;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:18px;background:#eee2d4}
+.christmas-mini-art{position:relative;min-height:132px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#d4bda5;overflow:hidden}
+.christmas-mini-art svg{width:100%;height:auto;max-height:140px;object-fit:contain}
+.christmas-mini-art span{position:absolute;bottom:0;left:0;right:0;padding:8px 5px;text-align:center;background:#45121fe8;color:#fff6e9;font:11px var(--serif)}
+.christmas-main-card .card-content{align-self:center;padding:30px}
+.christmas-main-card .card-content h3{font-size:31px}
+.card-price del,.product-price del{color:#a8907f;font-size:.75em;font-weight:400;margin-right:5px}
+.card-price small{font:10px var(--sans);color:#998477}
+.modal-wide:has(.product-options){max-width:860px}
+.product-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:18px 0 23px}
+.product-option{display:flex;flex-direction:column;position:relative;cursor:pointer;border:1px solid #e2d4c6;background:#fffaf4;padding:8px;transition:.2s}
+.product-option.selected{border:2px solid var(--wine);padding:7px;box-shadow:0 4px 16px #45121f18}
+.product-option input{position:absolute;right:10px;top:10px;accent-color:var(--wine);z-index:1}
+.product-art{height:132px;display:grid;place-items:center;background:#eee2d4}
+.product-art svg{width:100%;height:100%;object-fit:contain}
+.product-name{font:600 14px var(--serif);color:var(--wine);padding:9px 2px 3px}
+.product-price{font-size:12px;font-weight:700;color:var(--wine)}
+.discount-tag{position:absolute;top:8px;left:8px;background:var(--wine);color:#fff8ed;padding:4px 7px;font-size:8px;letter-spacing:.06em}
+.payment-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0}
+.payment-summary>div{display:grid;gap:5px;padding:12px;background:#efe2d4}
+.payment-summary span{font-size:8px;letter-spacing:.07em;color:#786862}
+.payment-summary b{font:600 17px var(--serif);color:var(--wine)}
+.screenshot-field{margin:13px 0}
+.screenshot-field input{height:auto;padding:10px;background:#fffaf5}
+.screenshot-field small{font-size:9px;color:var(--muted)}
+.receipt-preview{display:flex;align-items:center;gap:10px;color:#76665f;font-size:10px;margin:8px 0}
+.receipt-preview img{width:64px;height:64px;object-fit:cover;border:1px solid #dfd1c3}
+.booking-review{display:grid;gap:4px;padding:12px;margin:13px 0;background:#f0e5d9}
+.booking-review span{font-size:8px;letter-spacing:.12em;color:#8d786b}
+.booking-review b{font:600 16px var(--serif);color:var(--wine)}
+.booking-review small{color:var(--muted)}
+.modal .button:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.confirmation-mark{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--wine);color:#fff4e5;font-size:25px;margin-bottom:18px}
+.confirmation-card{display:grid;gap:8px;background:#eee2d4;padding:16px;margin:16px 0;color:#705d54;font-size:11px}
+.confirmation-card b{font:600 18px var(--serif);color:var(--wine)}
+.confirmation-card hr{border:0;border-top:1px solid #d8c8b9;width:100%}
+.admin-title-row{display:flex;justify-content:space-between;align-items:center}
+.admin-subhead{font-size:9px;letter-spacing:.14em;color:#8e796d;margin:20px 0 9px}
+.slot-count-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.slot-count{display:grid;gap:5px;background:#efe2d4;padding:11px;font-size:9px;color:#76645d}
+.slot-count strong{color:var(--wine)}
+.admin-table-wrap{overflow:auto;max-height:330px}
+.admin-schedule,.admin-slot-list{display:grid;gap:8px;margin:14px 0}
+.day-date-form,.capacity-form{display:grid;grid-template-columns:1.2fr 1fr auto;align-items:center;gap:10px;background:#efe2d4;padding:10px;font-size:10px}
+.day-date-form input,.capacity-form input{border:1px solid #dfd1c3;background:#fffaf5;padding:8px;min-width:0}
+.capacity-form{grid-template-columns:1.4fr 1fr auto}
+.capacity-form label{display:flex;align-items:center;gap:7px}
+.rtl .christmas-mini-art span,.rtl .product-name,.rtl .booking-review{text-align:right}
+@media(max-width:620px){.christmas-main-card{grid-template-columns:1fr}.christmas-product-strip{min-height:225px}.christmas-mini-art{min-height:100px}.christmas-mini-art svg{max-height:110px}.christmas-main-card .card-content{padding:22px}.product-options{gap:6px}.product-option{padding:5px}.product-option.selected{padding:4px}.product-art{height:92px}.product-name{font-size:11px}.product-price{font-size:10px}.discount-tag{font-size:7px;left:5px;top:5px}.payment-summary{gap:5px}.payment-summary>div{padding:8px}.payment-summary span{font-size:7px}.payment-summary b{font-size:14px}.slot-count-grid{grid-template-columns:repeat(2,1fr)}.day-date-form,.capacity-form{grid-template-columns:1fr auto}.day-date-form input,.capacity-form label{grid-column:1/-1}.day-date-form .button,.capacity-form .button{grid-column:2;grid-row:1}.admin-table{min-width:660px}}
+
+.workshop-grid{grid-template-columns:minmax(0,1fr)}
